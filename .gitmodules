@@ -4,3 +4,4 @@
 [submodule "contrib/librunt"]
 	path = contrib/librunt
 	url = https://github.com/stephenrkell/librunt.git
+	branch = upstream-fixes
